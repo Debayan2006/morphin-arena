@@ -1,0 +1,6 @@
+{
+ "id":"./","name":"Arc Guard • Morphin’ Arena","short_name":"Morphin Arena",
+ "start_url":"./?v=2F2D6DA2","scope":"./","display":"fullscreen","orientation":"landscape",
+ "background_color":"#060716","theme_color":"#0c1327","categories":["games"],
+ "icons":[{"src":"icon192.png","sizes":"192x192","type":"image/png"},{"src":"icon512.png","sizes":"512x512","type":"image/png"}]
+}
